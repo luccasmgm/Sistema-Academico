@@ -1,0 +1,15 @@
+# Ficheiros compilados
+*.class
+
+# Pastas de saída (onde ficam os .class)
+/bin/
+
+# Ficheiros e pastas de configuração locais do Eclipse
+.classpath
+.project
+.settings/
+
+# Ficheiros temporários e de sistema operativo (opcional, mas recomendado)
+.DS_Store
+Thumbs.db
+*.log
