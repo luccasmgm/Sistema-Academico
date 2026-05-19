@@ -53,7 +53,7 @@ import br.fatec.sistemaacademico.util.TabelaFactory;
 import br.fatec.sistemaacademico.util.ValidarCampos;
 import java.awt.Color;
 
-public class JanelaEstudantes extends JPanel {
+public class MenuEstudante extends JPanel {
 
 	private static final long serialVersionUID = 1L;
 
@@ -100,7 +100,7 @@ public class JanelaEstudantes extends JPanel {
 	private JEditorPane editorDocumentoBoletim;
 
 	
-	public JanelaEstudantes() {
+	public MenuEstudante() {
 		setBackground(new Color(128, 128, 128));
 		setLayout(null);
 		setBorder(new EmptyBorder(5, 5, 5, 5));
@@ -131,7 +131,7 @@ public class JanelaEstudantes extends JPanel {
 			}
 		});
 
-		String[] colunasAlunos = { "Matrícula ID", "Nome Completo", "Email", "Celular", "CPF", "Polo", "Formação" };
+		String[] colunasAlunos = { "Matrícula ID", "Nome Completo", "Email", "Celular", "CPF", "Unidade", "Curso" };
 
 		TabelaFactory.TabelaComponent tabelaComp = criarTabela.criarTabela(colunasAlunos, 21, 125, 690, 170);
 
@@ -1324,7 +1324,7 @@ public class JanelaEstudantes extends JPanel {
 
 					String downloads = System.getProperty("user.home") + "\\Downloads\\";
 
-					java.awt.Window parent = SwingUtilities.getWindowAncestor(JanelaEstudantes.this);
+					java.awt.Window parent = SwingUtilities.getWindowAncestor(MenuEstudante.this);
 					java.awt.FileDialog dialog = new java.awt.FileDialog((java.awt.Frame) parent, "Salvar Boletim",
 							java.awt.FileDialog.SAVE);
 
@@ -1380,7 +1380,7 @@ public class JanelaEstudantes extends JPanel {
 
 	}
 
-	public JanelaEstudantes(int abaInicial) {
+	public MenuEstudante(int abaInicial) {
 		this(); 
 		tbEstudante.setSelectedIndex(abaInicial);
 	}

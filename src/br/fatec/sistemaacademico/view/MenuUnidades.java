@@ -28,7 +28,7 @@ import br.fatec.sistemaacademico.util.TabelaFactory;
 import br.fatec.sistemaacademico.util.ValidarCampos;
 import java.awt.Color;
 
-public class JanelaPolos extends JPanel {
+public class MenuUnidades extends JPanel {
 
 	private static final long serialVersionUID = 1L;
 	private JTable tablePolos;
@@ -57,7 +57,7 @@ public class JanelaPolos extends JPanel {
 	private JComboBox cbEstadoCampusAlterar;
 
 	
-	public JanelaPolos() {
+	public MenuUnidades() {
 		setBackground(new Color(128, 128, 128));
 		setLayout(null);
 

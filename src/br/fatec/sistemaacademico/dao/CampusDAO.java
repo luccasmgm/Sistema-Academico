@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import br.fatec.sistemaacademico.model.Campus;
+import br.fatec.sistemaacademico.model.Curso;
 import br.fatec.sistemaacademico.util.ConnectionFactory;
 
 public class CampusDAO {
@@ -85,8 +86,6 @@ public class CampusDAO {
 		conn = ConnectionFactory.getConnection();
 
 		try {
-
-			
 
 			String sqlExcluirCampus = "DELETE FROM polo_educacional WHERE codigo_polo = ?";
 			PreparedStatement psCampus = conn.prepareStatement(sqlExcluirCampus);

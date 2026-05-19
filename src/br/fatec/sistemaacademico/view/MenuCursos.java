@@ -36,7 +36,7 @@ import br.fatec.sistemaacademico.util.CarregarComboBox;
 import br.fatec.sistemaacademico.util.TabelaFactory;
 import java.awt.Color;
 
-public class JanelaFormacoes extends JPanel {
+public class MenuCursos extends JPanel {
 
 	private static final long serialVersionUID = 1L;
 	private DefaultTableModel modeloTabela;
@@ -72,7 +72,7 @@ public class JanelaFormacoes extends JPanel {
 	private int cursoSelecionadoId;
 
 	
-	public JanelaFormacoes() {
+	public MenuCursos() {
 		setBackground(new Color(128, 128, 128));
 		setLayout(null);
 

@@ -25,7 +25,7 @@ import br.fatec.sistemaacademico.dao.DisciplinaDAO;
 import br.fatec.sistemaacademico.model.Disciplina;
 import br.fatec.sistemaacademico.util.TabelaFactory;
 
-public class JanelaMaterias extends JPanel {
+public class MenuDisciplinas extends JPanel {
 
 	private static final long serialVersionUID = 1L;
 	private DefaultTableModel modeloTabela;
@@ -41,7 +41,7 @@ public class JanelaMaterias extends JPanel {
 	private JTextField txtNomeDisciplinaAlterar;
 
 	
-	public JanelaMaterias() {
+	public MenuDisciplinas() {
 		setBackground(new Color(128, 128, 128));
 		setLayout(null);
 

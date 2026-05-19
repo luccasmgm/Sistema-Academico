@@ -24,7 +24,7 @@ public class MenuPrincipal extends JFrame {
 	private static final long serialVersionUID = 1L;
 	private JPanel contentPane;
 
-	private JanelaEstudantes telaAlunos;
+	private MenuEstudante telaAlunos;
 
 	public static void main(String[] args) {
 		try {
@@ -46,7 +46,7 @@ public class MenuPrincipal extends JFrame {
 	}
 
 	public MenuPrincipal() {
-		setIconImage(Toolkit.getDefaultToolkit().getImage("C:\\Users\\davi\\Downloads\\Coruja.png"));
+		setIconImage(Toolkit.getDefaultToolkit().getImage(getClass().getResource("/Coruja.png")));
 		setTitle("Sistema Acadêmico");
 		setBackground(new Color(128, 128, 128));
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -65,7 +65,7 @@ public class MenuPrincipal extends JFrame {
 
 				contentPane.removeAll();
 
-				JanelaEstudantes painelGerenciarAlunos = new JanelaEstudantes();
+				MenuEstudante painelGerenciarAlunos = new MenuEstudante();
 				painelGerenciarAlunos.setBounds(0, 0, contentPane.getWidth(), contentPane.getHeight());
 				contentPane.add(painelGerenciarAlunos);
 
@@ -87,7 +87,7 @@ public class MenuPrincipal extends JFrame {
 
 				contentPane.removeAll();
 
-				JanelaPolos painelCampus = new JanelaPolos();
+				MenuUnidades painelCampus = new MenuUnidades();
 				painelCampus.setBounds(0, 0, contentPane.getWidth(), contentPane.getHeight());
 				contentPane.add(painelCampus);
 
@@ -107,7 +107,7 @@ public class MenuPrincipal extends JFrame {
 
 				contentPane.removeAll();
 
-				JanelaFormacoes painelCurso = new JanelaFormacoes();
+				MenuCursos painelCurso = new MenuCursos();
 				painelCurso.setBounds(0, 0, contentPane.getWidth(), contentPane.getHeight());
 				contentPane.add(painelCurso);
 
@@ -127,7 +127,7 @@ public class MenuPrincipal extends JFrame {
 
 				contentPane.removeAll();
 
-				JanelaMaterias painelDisciplina = new JanelaMaterias();
+				MenuDisciplinas painelDisciplina = new MenuDisciplinas();
 				painelDisciplina.setBounds(0, 0, contentPane.getWidth(), contentPane.getHeight());
 				contentPane.add(painelDisciplina);
 
@@ -158,7 +158,7 @@ public class MenuPrincipal extends JFrame {
 		setContentPane(contentPane);
 		contentPane.setLayout(new BorderLayout());
 
-		telaAlunos = new JanelaEstudantes();
+		telaAlunos = new MenuEstudante();
 		telaAlunos.setBackground(new Color(128, 128, 128));
 		contentPane.add(telaAlunos, BorderLayout.CENTER);
 	}

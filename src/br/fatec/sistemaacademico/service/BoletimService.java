@@ -159,8 +159,20 @@ public class BoletimService {
 			double media = (n1 + n2) / 2.0;
 			int faltas = nf.getQuantidadeAusencias();
 
-			String situacao = media >= 6 ? "<span class='aprovado'>APROVADO</span>"
-					: "<span class='reprovado'>REPROVADO</span>";
+			String situacao;
+			
+			// 1. Validação de faltas (mais de 20 ausências reprova direto)
+			if (faltas > 20) {
+				situacao = "<span class='reprovado'>REPROVADO POR FALTAS</span>";
+			} 
+			// 2. Se as faltas estiverem OK, valida pela média maior ou igual a 6
+			else if (media >= 6.0) {
+				situacao = "<span class='aprovado'>APROVADO</span>";
+			} 
+			// 3. Caso contrário, reprovado por nota
+			else {
+				situacao = "<span class='reprovado'>REPROVADO POR NOTA</span>";
+			}
 
 			html.append("<tr>");
 			html.append("<td class='disciplina-col'>" + disciplinaNome + "</td>");
