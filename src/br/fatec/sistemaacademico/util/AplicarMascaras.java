@@ -5,7 +5,7 @@ import javax.swing.text.MaskFormatter;
 import java.text.ParseException;
 
 public class AplicarMascaras {
-
+//formatando as entradas do usuario
     public static void aplicar(JFormattedTextField campo, String tipo) {
         try {
             MaskFormatter mascara = null;
