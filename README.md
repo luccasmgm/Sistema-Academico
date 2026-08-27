@@ -1,36 +1,39 @@
-# Sistema Acadêmico - Fatec
+# 🎓 Sistema Acadêmico - POO
 
-Um sistema de gestão acadêmica desktop desenvolvido em Java. Este projeto aplica o padrão de arquitetura MVC (Model-View-Controller) e realiza o gerenciamento completo de alunos, disciplinas, polos educacionais e notas.
+Um sistema de gerenciamento acadêmico desenvolvido em Java para desktop, focado na aplicação prática dos conceitos de Programação Orientada a Objetos (POO). O projeto permite o gerenciamento de alunos, cursos, disciplinas e a geração automatizada de boletins acadêmicos em formato PDF.
 
-## Funcionalidades
+## 🚀 Funcionalidades
+* Cadastro e consulta de alunos, cursos e disciplinas.
+* Lançamento e cálculo automático de notas e faltas.
+* Validação de aprovação/reprovação (média >= 6.0 e faltas limite de 20).
+* Geração e exportação de Boletim Acadêmico em PDF a partir de templates HTML.
 
-* **Gestão de Alunos:** Cadastro, alteração, exclusão e consulta de estudantes.
-* **Gestão Acadêmica:** Controle de polos/unidades, cursos e turmas.
-* **Avaliações e Frequência:** Lançamento de notas (Avaliação 1 e 2) e controle de faltas.
-* **Integração com API Externa:** Busca automática de endereço (logradouro, bairro, cidade, estado) a partir do CEP via API ViaCEP.
-* **Emissão de Boletim:** Geração automática e visualização de boletim acadêmico em formato HTML.
+## 🛠️ Tecnologias Utilizadas
+* **Linguagem:** Java (utilizando Text Blocks, requer Java 15+)
+* **Banco de Dados:** MySQL (via XAMPP)
+* **Bibliotecas Adicionais:** 
+  * `mysql-connector-java`: Driver JDBC para conexão com o banco.
+  * `iTextPDF 5` e `XMLWorker`: Para conversão do layout HTML e emissão dos boletins em PDF.
 
-## Tecnologias Utilizadas
+## ⚙️ Como Executar o Projeto
 
-* **Java SE (Swing / WindowBuilder):** Criação da interface gráfica e lógica de negócios.
-* **MySQL:** Banco de dados relacional para persistência de dados.
-* **JDBC:** Comunicação e transações com o banco de dados.
-* **Padrão MVC:** Organização estrutural em pacotes (`model`, `view`, `dao`, `util`, `service`).
+1. **Banco de Dados:**
+   * Inicie o Apache e o MySQL no XAMPP.
+   * Crie o banco de dados `bd_sistema_academico` executando o script SQL fornecido na pasta do projeto.
+   * *Nota: O projeto está configurado para rodar na porta 3307.*
 
-## Como executar o projeto
+2. **Configuração da IDE (VS Code / Eclipse):**
+   * Clone este repositório.
+   * Adicione os arquivos `.jar` (`mysql-connector`, `itextpdf` e `xmlworker`) localizados na pasta `lib` ao *Build Path* / *Referenced Libraries* do seu projeto.
+   * Execute a classe principal para iniciar a interface gráfica.
 
-1. Clone este repositório: `git clone https://github.com/publiodavi/project-sistema-academico.git`
-2. Importe o projeto na sua IDE (Eclipse, IntelliJ, etc.).
-3. Configure o banco de dados MySQL executando os scripts `.sql` localizados na raiz do projeto (`bd_sistema_academico.sql`).
-4. Ajuste as credenciais do banco de dados (usuário e senha) no ficheiro `src/br/fatec/sistemaacademico/util/ConnectionFactory.java`.
-5. Execute a classe `MenuPrincipal.java` para abrir o sistema.
-6. Certifique-se de ter o Java na versão 21+ na sua máquina.
+## 👨‍💻 Autores e Créditos
 
-## Equipe de Desenvolvimento
+Projeto desenvolvido como requisito acadêmico para o curso de Tecnologia da Informação na **Fatec Guarulhos**, sob orientação do professor **Jadir Custodio Mendonça Junior**.
 
-Projeto desenvolvido pelos alunos da FATEC Guarulhos e orientados pelo professor Jadir Custodio Mendonça Junior:
+**Equipe de Desenvolvimento:**
+* Luccas Moreira Rodrigues
 * Arthur Germano
 * Davi de Souza Públio
 * João Antonio Freitas Lima
-* Luccas Moreira Rodrigues
 * Matheus Silkinaite de Brito
