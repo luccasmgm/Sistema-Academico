@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\T-GAMER\\Downloads\\itextpdf-5.5.13.5.jar",
+        "c:\\Users\\T-GAMER\\Downloads\\xmlworker-5.5.13.3.jar",
+        "c:\\Users\\T-GAMER\\Downloads\\json-20251224.jar",
+        "c:\\Users\\T-GAMER\\Downloads\\mysql-connector-j-8.0.33.jar"
+    ]
+}
